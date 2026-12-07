@@ -23,6 +23,16 @@
     background-color: rgba(255, 144, 14, 0.1);
 }
 
+.btn-primary {
+    background-color: #ff900e;
+    color: white;
+    padding: 20px 25px;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+
+
 
 /* NAVBAR */
 .navbar {
@@ -43,4 +53,29 @@
 .navbar, .banner {
     max-width: 1440px;
     margin: 0 auto;
+}
+
+/* banner related styles */
+.banner-content {
+    max-width: 850px;
+    margin: 0 auto;
+    border: 1px solid red;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.banner-title {
+    font-weight: 700;
+    font-size: 4rem;
+}
+
+.banner-image {
+    width: 100%;
+}
+
+/* Responsive Media Query */
+@media screen and (max-width: 576px) {
+    .navbar, .nav-link {
+        flex-direction: column;
+    }
 }
