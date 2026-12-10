@@ -159,6 +159,27 @@ main > section {
     margin-top: 10px;
 }
 
+/* features related style */
+.features {
+    display: flex;
+    gap: 100px;
+}
+
+.feature-card {
+    padding: 30px;
+    box-shadow: 0 4px 30px 0 #42424250;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.feature-card .feature-title {
+    font-weight: 600;
+    font-size: 1.25rem;
+    margin-top: 0;
+    margin-bottom: 0;
+    
+}
+
 /* Sponsor related styles */
 .sponsor-info {
     max-width: 540px;
@@ -173,6 +194,12 @@ main > section {
 
 .sponsor-company img {
     filter: grayscale(100%);
+}
+
+/* features section related style */
+#feature-section-title {
+    border-left: 5px solid #ff900e;
+    padding-left: 20px;
 }
 
 /* Responsive Media Query */
